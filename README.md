@@ -32,8 +32,10 @@ This project combines two datasets:
 
 ### 🎬 TMDB 1M Movies Dataset
 
-Provides movie metadata such as:
 Link🔗: https://www.kaggle.com/datasets/asaniczka/tmdb-movies-dataset-2023-930k-movies
+
+Provides movie metadata such as:
+
 
 * Genres
 * Keywords
